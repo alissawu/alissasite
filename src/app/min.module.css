@@ -1,0 +1,14 @@
+.page{max-width:560px;margin:0 auto;padding:96px 24px;font-size:15px;line-height:1.65;color:#222}
+.head{display:flex;align-items:center;gap:14px;margin-bottom:28px}
+.head h1{font-size:18px;font-weight:500;margin:0;letter-spacing:0}
+.avatar{width:44px;height:auto;border-radius:6px}
+.page p{margin:0 0 14px}
+.page h2{font-size:13px;font-weight:500;color:#888;margin:40px 0 10px}
+.list{list-style:none;padding:0;margin:0}
+.list li{margin-bottom:8px}
+.desc{color:#777}
+.more{display:inline-block;margin-top:6px;font-size:13px}
+.page a{color:#222;text-decoration:underline;text-underline-offset:3px;text-decoration-color:#ccc}
+.page a:hover{text-decoration-color:#222}
+.links{display:flex;gap:18px;margin-top:48px;font-size:14px}
+.back{font-size:13px}

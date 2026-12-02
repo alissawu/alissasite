@@ -9,7 +9,7 @@ export default function DoodlesPage() {
       <Navigation />
 
       <main className={styles.postPage}>
-        <Link href="/blog" className={styles.backLink}>
+        <Link href="/writing" className={styles.backLink}>
           &larr; Back to Blog
         </Link>
 
@@ -21,7 +21,7 @@ export default function DoodlesPage() {
             <PanelCarousel
               title="Doodles"
               slug="doodles"
-              basePath="/blog/doodles/"
+              basePath="/writing/doodles/"
               showSpoilerControls={false}
               panels={[
                 {

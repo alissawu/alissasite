@@ -18,7 +18,7 @@ export default function Navigation() {
           </Link>
         </li>
         <li>
-          <Link href="/blog" prefetch={true}>
+          <Link href="/writing" prefetch={true}>
             Blog
           </Link>
         </li>

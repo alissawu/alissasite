@@ -7,7 +7,7 @@ export default function BertExplainer() {
     <>
       <Navigation />
       <main className={styles.postPage}>
-        <Link href="/blog" className={styles.backLink}>
+        <Link href="/writing" className={styles.backLink}>
           ← Back to Blog
         </Link>
         <article className={styles.postContent}>

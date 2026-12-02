@@ -9,7 +9,7 @@ export default function Poast() {
       <Navigation />
 
       <main className={styles.postPage}>
-        <Link href="/blog" className={styles.backLink}>
+        <Link href="/writing" className={styles.backLink}>
           ← Back to Blog
         </Link>
 
@@ -76,7 +76,7 @@ export default function Poast() {
               is USB-C compatible.
             </p>
             <Image
-              src="/blog/qol/sd-card-convo.png"
+              src="/writing/qol/sd-card-convo.png"
               alt="iMessage conversation about SD card readers"
               width={1256}
               height={538}
