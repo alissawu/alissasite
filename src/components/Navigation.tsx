@@ -18,23 +18,8 @@ export default function Navigation() {
           </Link>
         </li>
         <li>
-          <Link href="/work" prefetch={true}>
-            Work
-          </Link>
-        </li>
-        <li>
-          <Link href="/math" prefetch={true}>
-            Math
-          </Link>
-        </li>
-        <li>
           <Link href="/blog" prefetch={true}>
             Blog
-          </Link>
-        </li>
-        <li>
-          <Link href="/photos" prefetch={true}>
-            Photos
           </Link>
         </li>
       </ul>

@@ -48,6 +48,10 @@ export default function Home() {
             I enjoy interesting problems. I also like nightcore, ai alignment, cats, light mode, and other somewhat idiosyncratic things.
             </p>
             <p className={styles.bio}>
+            I&apos;ve spent two summers at Visa, working on agent evals and before that a multi-agent root cause analysis system. Before that I did NLP research at Duke and data science R&amp;D at Interos.
+            Right now I&apos;m building ZapApp and a pair of motorized cat ears.
+            </p>
+            <p className={styles.bio}>
             I&apos;m the Startup Week Engineering Lead for Tech@NYU, and I&apos;m a member of Stern EEG and Business Analytics Club.
             </p>
             <p className={styles.bio}>
